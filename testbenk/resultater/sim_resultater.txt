@@ -1,0 +1,87 @@
+# T1 ekko av 0x55 og malt bittid per baudrate
+# baud_sel;baudrate;ideell_bittid_ns;malt_bittid_ns;avvik_ppm;forsinkelse_us;ekko
+0000;115200;8.680555555555555e3;8.684444444444445e3;4.48000000000226e2;8.489e1;OK
+0001;100000;1.0e4;1.0002222222222223e4;2.2222222222234578e2;9.7753e1;OK
+0010;200000;5.0e3;5.002222222222223e3;4.444444444444695e2;4.902e1;OK
+0011;300000;3.3333333333333335e3;3.3355555555555557e3;6.666666666665933e2;3.276e1;OK
+0100;400000;2.5e3;2.502222222222222e3;8.88888888888939e2;2.4626e1;OK
+0101;500000;2.0e3;2.0022222222222222e3;1.1111111111110627e3;1.975e1;OK
+0110;600000;1.6666666666666667e3;1.668888888888889e3;1.3333333333334085e3;1.652e1;OK
+0111;700000;1.4285714285714287e3;1.431111111111111e3;1.777777777777656e3;1.4193e1;OK
+1000;800000;1.25e3;1.2533333333333333e3;2.666666666666595e3;1.2451e1;OK
+1001;900000;1.111111111111111e3;1.1133333333333333e3;2.0000000000000018e3;1.1085e1;OK
+1010;1000000;1.0e3;1.0022222222222222e3;2.2222222222221253e3;1.0002e1;OK
+# T2 alle 256 verdier per baudrate
+# baudrate;sendt;feil
+115200;256;0
+100000;256;0
+200000;256;0
+300000;256;0
+400000;256;0
+500000;256;0
+600000;256;0
+700000;256;0
+800000;256;0
+900000;256;0
+1000000;256;0
+# T3 byge med 100 tegn uten pause
+# baudrate;sendt;mottatt;feil_verdi
+115200;100;100;0
+1000000;100;100;0
+# T4 toleranse for baudavvik hos senderen
+# baudrate;avvik_prosent;feil_av_256
+115200;-7;224
+115200;-6;192
+115200;-5;0
+115200;-4;0
+115200;-3;0
+115200;-2;0
+115200;-1;0
+115200;0;0
+115200;1;0
+115200;2;0
+115200;3;0
+115200;4;0
+115200;5;0
+115200;6;128
+115200;7;192
+1000000;-7;192
+1000000;-6;0
+1000000;-5;0
+1000000;-4;0
+1000000;-3;0
+1000000;-2;0
+1000000;-1;0
+1000000;0;0
+1000000;1;0
+1000000;2;0
+1000000;3;0
+1000000;4;0
+1000000;5;128
+1000000;6;192
+1000000;7;224
+# T5 feilinnsproyting (115200 baud)
+# test;forventet;resultat;status
+Rammefeil (stoppbit=0);ingen ekko;ingen ekko;OK
+Gyldig tegn etter rammefeil;C3;C3;OK
+Lav puls 500 ns;ingen ekko ved puls < ca. halv bit;ingen ekko;OK
+Lav puls 1000 ns;ingen ekko ved puls < ca. halv bit;ingen ekko;OK
+Lav puls 1500 ns;ingen ekko ved puls < ca. halv bit;ingen ekko;OK
+Lav puls 2000 ns;ingen ekko ved puls < ca. halv bit;ingen ekko;OK
+Lav puls 2500 ns;ingen ekko ved puls < ca. halv bit;ingen ekko;OK
+Lav puls 3000 ns;ingen ekko ved puls < ca. halv bit;ingen ekko;OK
+Lav puls 3500 ns;ingen ekko ved puls < ca. halv bit;ingen ekko;OK
+Lav puls 4000 ns;ingen ekko ved puls < ca. halv bit;ingen ekko;OK
+Stoypuls 600 ns i databit 3;00;00;OK
+Stoypuls 1200 ns i databit 3;00;00;OK
+Stoypuls 1800 ns i databit 3;00;00;OK
+# T6 kontrollmodul (115200 baud)
+# test;forventet;resultat;status
+7-segment for 41;41;41;OK
+7-segment for 7E;7E;7E;OK
+7-segment for C9;C9;C9;OK
+LED ved mottatt tegn;100 ms;9.9737e1 ms;OK
+Knapp, str_sel=0;41;41;OK
+Knapp, str_sel=1;11 tegn (Hello UART + LF);11 tegn, 0 feil;OK
+# TOTALT ANTALL FEIL (forventede tester): 0
+# Simulert tid: 1332731384444310 fs

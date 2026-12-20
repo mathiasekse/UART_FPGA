@@ -1,0 +1,9 @@
+# ESP32 main.cpp, kommando: burst 100
+# Maskinvaretest DE10-Lite + ESP32, 17.12.2026, 115200 baud.
+
+[burst] 100 tegn tett på 115200 baud
+  Sendt:  0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZab
+  Ekko:   0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZab
+  Byge på 100 tegn: mottatt 100, feil verdi 0
+OK: alle tegnene kom tilbake i riktig rekkefølge.
+HEX1 HEX0 skal vise: 6 2   (tegnet 'b')

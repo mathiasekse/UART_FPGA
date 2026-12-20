@@ -1,0 +1,9 @@
+Tom etter reset;OK
+Full etter 16 skriv;OK
+Riktig rekkefolge 0..15 (FIFO);OK
+Tom etter 16 les, byte 16 ble forkastet ved overflyt;OK
+Les fra tom FIFO ignoreres;OK
+Samtidig skriv og les;OK
+Tom igjen;OK
+Pekerne gar rundt (40 byte);OK
+# TOTALT ANTALL FEIL: 0

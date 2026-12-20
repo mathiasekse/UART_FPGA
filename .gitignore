@@ -1,0 +1,30 @@
+db/
+incremental_db/
+output_files/
+simulation/
+*.rpt
+*.summary
+*.smsg
+*.qws
+*.sof
+*.pof
+
+# Questa/ModelSim
+work/
+transcript
+*.wlf
+vsim.wlf
+modelsim.ini
+
+# macOS
+.DS_Store
+
+# LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.wc

@@ -1,0 +1,87 @@
+# ESP32 main.cpp, kommando: sveip
+# Maskinvaretest DE10-Lite + ESP32, 17.12.2026. Hver rad: ekko 0x55, alle 256 verdier, byge på 64 tegn.
+
+[sveip] For hver baudrate: sett bryterne, trykk Enter.
+        s + Enter hopper over, q + Enter avslutter.
+
+Sett SW3-SW0 = 0000 (115200 baud) og trykk Enter: 
+[ESP32] Baudrate mot FPGA: 115200
+  Ekko 0x55: OK
+  Byge på 64 tegn: mottatt 64, feil verdi 0
+  => OK
+
+Sett SW3-SW0 = 0001 (100000 baud) og trykk Enter: 
+[ESP32] Baudrate mot FPGA: 100000
+  Ekko 0x55: OK
+  Byge på 64 tegn: mottatt 64, feil verdi 0
+  => OK
+
+Sett SW3-SW0 = 0010 (200000 baud) og trykk Enter: 
+[ESP32] Baudrate mot FPGA: 200000
+  Ekko 0x55: OK
+  Byge på 64 tegn: mottatt 64, feil verdi 0
+  => OK
+
+Sett SW3-SW0 = 0011 (300000 baud) og trykk Enter: 
+[ESP32] Baudrate mot FPGA: 300000
+  Ekko 0x55: OK
+  Byge på 64 tegn: mottatt 64, feil verdi 0
+  => OK
+
+Sett SW3-SW0 = 0100 (400000 baud) og trykk Enter: 
+[ESP32] Baudrate mot FPGA: 400000
+  Ekko 0x55: OK
+  Byge på 64 tegn: mottatt 64, feil verdi 0
+  => OK
+
+Sett SW3-SW0 = 0101 (500000 baud) og trykk Enter: 
+[ESP32] Baudrate mot FPGA: 500000
+  Ekko 0x55: OK
+  Byge på 64 tegn: mottatt 64, feil verdi 0
+  => OK
+
+Sett SW3-SW0 = 0110 (600000 baud) og trykk Enter: 
+[ESP32] Baudrate mot FPGA: 600000
+  Ekko 0x55: OK
+  Byge på 64 tegn: mottatt 64, feil verdi 0
+  => OK
+
+Sett SW3-SW0 = 0111 (700000 baud) og trykk Enter: 
+[ESP32] Baudrate mot FPGA: 700000
+  Ekko 0x55: OK
+  Byge på 64 tegn: mottatt 64, feil verdi 0
+  => OK
+
+Sett SW3-SW0 = 1000 (800000 baud) og trykk Enter: 
+[ESP32] Baudrate mot FPGA: 800000
+  Ekko 0x55: OK
+  Byge på 64 tegn: mottatt 64, feil verdi 0
+  => OK
+
+Sett SW3-SW0 = 1001 (900000 baud) og trykk Enter: 
+[ESP32] Baudrate mot FPGA: 900000
+  Ekko 0x55: OK
+  Byge på 64 tegn: mottatt 64, feil verdi 0
+  => OK
+
+Sett SW3-SW0 = 1010 (1000000 baud) og trykk Enter: 
+[ESP32] Baudrate mot FPGA: 1000000
+  Ekko 0x55: OK
+  Byge på 64 tegn: mottatt 64, feil verdi 0
+  => OK
+
+Oppsummering:
+  0000   115200 baud  OK
+  0001   100000 baud  OK
+  0010   200000 baud  OK
+  0011   300000 baud  OK
+  0100   400000 baud  OK
+  0101   500000 baud  OK
+  0110   600000 baud  OK
+  0111   700000 baud  OK
+  1000   800000 baud  OK
+  1001   900000 baud  OK
+  1010  1000000 baud  OK
+
+Sett SW3-SW0 tilbake til 0000.
+[ESP32] Baudrate mot FPGA: 115200

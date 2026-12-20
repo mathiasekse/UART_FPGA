@@ -1,0 +1,2 @@
+PARITY_MODE=1;alle 256 verdier TX->RX;feil=0
+PARITY_MODE=1;feil paritetsbit;tegnet forkastet;OK

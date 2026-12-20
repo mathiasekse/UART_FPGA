@@ -1,0 +1,1 @@
+PARITY_MODE=0;alle 256 verdier TX->RX;feil=0
